@@ -1,0 +1,5 @@
+{
+  "name": "Transit Network Builder",
+  "description": "A high-performance transit schedule analysis tool. Parse Excel/PDF schedules, visualize connection matrices, and optimize networks using Gemini AI.",
+  "requestFramePermissions": []
+}
